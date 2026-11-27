@@ -16,8 +16,16 @@
             <padding>
                 <Insets topRightBottomLeft="15"/>
             </padding>
-
             <Button text="Dashboard" maxWidth="Infinity"/>
+            <Button text="Transactions" maxWidth="Infinity"/>
+            <Button text="Categories" maxWidth="Infinity"/>
+            <Button text="Reports" maxWidth="Infinity"/>
+            <Button text="Settings" maxWidth="Infinity"/>
         </VBox>
     </left>
+    <center>
+        <StackPane>
+            <Label text="Dashboard"/>
+        </StackPane>
+    </center>
 </BorderPane>
