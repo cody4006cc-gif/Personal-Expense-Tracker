@@ -16,6 +16,7 @@
             <padding>
                 <Insets topRightBottomLeft="15"/>
             </padding>
+
             <Button text="Dashboard" maxWidth="Infinity"/>
         </VBox>
     </left>
