@@ -2,15 +2,21 @@
 <?import javafx.scene.control.*?>
 <?import javafx.scene.layout.*?>
 <?import javafx.geometry.Insets?>
-<BorderPane xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.expensetracker.controller.MainController">
+<BorderPane xmlns="http://javafx.com/javafx/17.0.12"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="com.expensetracker.controller.MainController"
+>
     <top>
         <HBox alignment="CENTER_LEFT" prefHeight="65" spacing="15">
             <Label text="Personal Expense Tracker"/>
         </HBox>
     </top>
     <left>
-        <VBox spacing="10" prefWidth="200" padding="15">
-            <Button text="Dashboard"/>
+        <VBox spacing="10" prefWidth="200">
+            <padding>
+                <Insets topRightBottomLeft="15"/>
+            </padding>
+            <Button text="Dashboard" maxWidth="Infinity"/>
         </VBox>
     </left>
 </BorderPane>
