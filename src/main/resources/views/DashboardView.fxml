@@ -5,10 +5,12 @@
 <VBox xmlns="http://javafx.com/javafx/17.0.12"
       xmlns:fx="http://javafx.com/fxml/1"
       spacing="15"
+      fx:controller="com.expensetracker.controller.DashboardController"
 >
     <padding>
         <Insets topRightBottomLeft="20"/>
     </padding>
     <Label fx:id="dashboardTitle" text="Dashboard"/>
+    <Label fx:id="welcomeMessage" text="Welcome back"/>
 
 </VBox>
