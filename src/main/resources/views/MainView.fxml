@@ -5,6 +5,7 @@
 <BorderPane xmlns="http://javafx.com/javafx/17.0.12"
             xmlns:fx="http://javafx.com/fxml/1"
             fx:controller="com.expensetracker.controller.MainController"
+            stylesheets="/css/main.css"
 >
     <top>
         <HBox alignment="CENTER_LEFT" prefHeight="65" spacing="15">
@@ -16,11 +17,11 @@
             <padding>
                 <Insets topRightBottomLeft="15"/>
             </padding>
-            <Button text="Dashboard" maxWidth="Infinity"/>
-            <Button text="Transactions" maxWidth="Infinity"/>
-            <Button text="Categories" maxWidth="Infinity"/>
-            <Button text="Reports" maxWidth="Infinity"/>
-            <Button text="Settings" maxWidth="Infinity"/>
+            <Button text="Dashboard" maxWidth="Infinity" styleClass="nav-buttons"/>
+            <Button text="Transactions" maxWidth="Infinity" styleClass="nav-buttons"/>
+            <Button text="Categories" maxWidth="Infinity" styleClass="nav-buttons"/>
+            <Button text="Reports" maxWidth="Infinity" styleClass="nav-buttons"/>
+            <Button text="Settings" maxWidth="Infinity" styleClass="nav-buttons"/>
         </VBox>
     </left>
     <center>
