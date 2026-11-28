@@ -28,8 +28,6 @@
         </VBox>
     </left>
     <center>
-        <StackPane fx:id="contentArea">
-            <Label text="Dashboard"/>
-        </StackPane>
+        <StackPane fx:id="contentArea"/>
     </center>
 </BorderPane>
