@@ -1,6 +1,8 @@
 .root{
     -fx-background-color: #625f5f;
 }
+
+
 .nav-buttons{
     -fx-background-color: #3a3737;
     -fx-text-fill: #b6b3b3;
@@ -11,3 +13,10 @@
 .nav-buttons:hover{
     -fx-background-color: #524e4e;
 }
+.nav-buttons:pressed{
+    -fx-background-color: #2d2b2b;
+}
+.nav-buttons:selected{
+    -fx-background-color: #837f7f;
+}
+

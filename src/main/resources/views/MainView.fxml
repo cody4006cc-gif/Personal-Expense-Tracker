@@ -17,15 +17,18 @@
             <padding>
                 <Insets topRightBottomLeft="15"/>
             </padding>
-            <Button text="Dashboard" maxWidth="Infinity" styleClass="nav-buttons"/>
-            <Button text="Transactions" maxWidth="Infinity" styleClass="nav-buttons"/>
-            <Button text="Categories" maxWidth="Infinity" styleClass="nav-buttons"/>
-            <Button text="Reports" maxWidth="Infinity" styleClass="nav-buttons"/>
-            <Button text="Settings" maxWidth="Infinity" styleClass="nav-buttons"/>
+            <fx:define>
+                <ToggleGroup fx:id="navigationGroup"/>
+            </fx:define>
+            <ToggleButton text="Dashboard" maxWidth="Infinity" styleClass="nav-buttons" toggleGroup="$navigationGroup" selected="true" onAction="#showDashboard"/>
+            <ToggleButton text="Transactions" maxWidth="Infinity" styleClass="nav-buttons" toggleGroup="$navigationGroup" onAction="#showTransactions"/>
+            <ToggleButton text="Categories" maxWidth="Infinity" styleClass="nav-buttons" toggleGroup="$navigationGroup"/>
+            <ToggleButton text="Reports" maxWidth="Infinity" styleClass="nav-buttons" toggleGroup="$navigationGroup"/>
+            <ToggleButton text="Settings" maxWidth="Infinity" styleClass="nav-buttons" toggleGroup="$navigationGroup"/>
         </VBox>
     </left>
     <center>
-        <StackPane>
+        <StackPane fx:id="contentArea">
             <Label text="Dashboard"/>
         </StackPane>
     </center>
