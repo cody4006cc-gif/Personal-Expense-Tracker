@@ -1,0 +1,15 @@
+<?import javafx.scene.layout.VBox?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Label?>
+<VBox xmlns="http://javafx.com/javafx/17.0.12"
+      xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="com.expensetracker.controller.SummaryCardController"
+      spacing="8"
+>
+    <padding>
+        <Insets topRightBottomLeft="15"/>
+    </padding>
+    <Label fx:id="cardTitle" text="Card Title"/>
+    <Label fx:id="cardValue" text="$0.00"/>
+
+</VBox>
